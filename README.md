@@ -4,6 +4,12 @@ An interactive sales dashboard built in **Power BI** using Microsoft's [Financia
 
 ![Dashboard screenshot](dashboard.png)
 
+
+
+https://github.com/user-attachments/assets/2e7b9925-72e4-4f8f-a33a-8ac86d8a90ed
+
+
+
 ## What the dashboard shows
 
 | Visual | Purpose |
